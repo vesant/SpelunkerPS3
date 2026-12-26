@@ -1,0 +1,18 @@
+# example systemd service unit for headless linux local servers
+# copy to /etc/systemd/system/spelunkr-server.service and adjust workingdirectory and user
+[Unit]
+Description=spelunkr ps3 local proxy and transcoder server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=spelunkr
+WorkingDirectory=/opt/spelunkr-ps3
+ExecStart=/usr/bin/python3 /opt/spelunkr-ps3/run_spelunkr.py --no-elevate
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

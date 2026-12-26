@@ -1,0 +1,21 @@
+# docker compose setup for dedicated local server deployment
+services:
+  spelunkr-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: spelunkr-ps3-server
+    restart: unless-stopped
+    ports:
+      - "8787:8787/tcp"
+      - "8787:8787/udp"
+    environment:
+      - SPELUNKR_HOST=0.0.0.0
+      - SPELUNKR_PORT=8787
+      - SPELUNKR_DISCOVERY_PORT=8787
+      - CACHE_DIR=/data/cache
+    volumes:
+      - spelunkr_cache:/data/cache
+
+volumes:
+  spelunkr_cache:

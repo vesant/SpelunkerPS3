@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+<!-- param.sfo template with category av for ps3 xmb tv/video services column -->
+<sfo>
+	<value name="APP_VER" type="string">
+		01.13
+	</value>
+	<value name="ATTRIBUTE" type="integer">
+		0
+	</value>
+	<value name="BOOTABLE" type="integer">
+		1
+	</value>
+	<value name="CATEGORY" type="string">
+		AV
+	</value>
+	<value name="LICENSE" type="string">
+		Spelunkr TV PS3 homebrew client built with PSL1GHT.
+	</value>
+	<value name="PARENTAL_LEVEL" type="integer">
+		0
+	</value>
+	<value name="PS3_SYSTEM_VER" type="string">
+		03.4000
+	</value>
+	<value name="RESOLUTION" type="integer">
+		63
+	</value>
+	<value name="SOUND_FORMAT" type="integer">
+		279
+	</value>
+	<value name="TITLE" type="string">
+		Spelunkr TV
+	</value>
+	<value name="TITLE_ID" type="string">
+		SPELK0001
+	</value>
+	<value name="VERSION" type="string">
+		01.13
+	</value>
+</sfo>

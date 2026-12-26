@@ -1,0 +1,23 @@
+# python environment and caches
+server/.venv/
+server/.cache/
+server/.pytest_cache/
+server/.env
+__pycache__/
+*.py[cod]
+*.log
+
+# ps3 build outputs and temporary binaries
+ps3/build/
+ps3/*.elf
+ps3/*.self
+ps3/*.fake.self
+ps3/*.pkg
+ps3/*.sfo
+dist/
+
+# os and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

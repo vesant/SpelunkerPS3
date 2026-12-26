@@ -1,0 +1,12 @@
+# server connection settings for spelunkr tv on ps3
+# copy to /dev_hdd0/game/spelk0001/usrdir/config.ini or /dev_usb000/spelunkr_config.ini
+# when auto_discover=1 and server_host=auto, ps3 finds the server on lan via udp 8787
+auto_discover=1
+server_host=auto
+last_server_host=192.168.31.239
+server_port=8787
+video_w=640
+video_h=360
+video_fps=25
+video_q=6
+log_udp_host=
